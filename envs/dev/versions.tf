@@ -8,7 +8,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "REPLACE-WITH-YOUR-STATE-BUCKET"
+    bucket       = "test_bucket"
     key          = "dev/terraform.tfstate"
     region       = "eu-west-2"
     encrypt      = true
